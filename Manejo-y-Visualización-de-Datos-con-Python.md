@@ -54,5 +54,10 @@ Finalmente se muestra las gráficas obtenidas.
 ## Conclusión
 * Bokeh es una librería que nos permite la presentación de gráficas novedosas y estéticamente hermosas, pero tras la des-continuación de bokeh.charts, se perdió un gran potencial por su parte para presentar diferentes tipos de gráficas, por lo que requiere un control mas profundo de el y otras librerías para obtener el mismo resultado.  
 
-## 
+## Bibliografía
 
+* Bokeh.pydata.org. (2017). Welcome to Bokeh — Bokeh 0.12.11 documentation. [online] Available at: https://bokeh.pydata.org/en/latest/index.html.
+
+* Pandas.pydata.org. (2017). pandas: powerful Python data analysis toolkit — pandas 0.21.0 documentation. [online] Available at: http://pandas.pydata.org/pandas-docs/stable/index.html.
+
+* Jupyter.org. (2017). Project Jupyter. [online] Available at: http://jupyter.org/.
