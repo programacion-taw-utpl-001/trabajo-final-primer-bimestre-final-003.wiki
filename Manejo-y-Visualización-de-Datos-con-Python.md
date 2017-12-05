@@ -6,8 +6,12 @@
 ***
 
 Autores : **Jorge Hurtado - Jonathan Rosero**
-## Marco Teórico:
 
+## Introducción:
+
+Para el siguiente trabajo basado en la desigualdad entre **Hombres y Mujeres en el Ecuador**, se usaran los datos estadísticos extraídos de [Ecuador en Cifras](http://www.ecuadorencifras.gob.ec/estadisticas/), esto nos otorgara una serie de tablas con las que trabajaremos. Mediante el uso de bibliotecas como: **jupyter, pandas y bokeh**, crearemos gráficas estadísticas sobre dicho tema, de forma que sea mas plausible la desigualdad existente entre ambos sexos, sea en campos como la demografía, economía, política, entre otras. 
+
+## Marco Teórico:
 **Python** es un lenguaje de programación dinámico, interpretado y de alto nivel ampliamente utilizado. Su filosofía de diseño enfatiza la legibilidad del código, y su sintaxis permite a los programadores expresar conceptos en menos líneas de código de lo que sería posible en lenguajes como C++ o Java. El lenguaje proporciona construcciones destinadas a permitir programas claros tanto a pequeña como a gran escala.
 
 **Pandas** es una librería destinada para el análisis de datos, permitiendo generar estructuras de datos aptas para representar de forma clara y precisa a los mismos (tablas).
@@ -25,10 +29,6 @@ python3 -m pip install bokeh
 ```
 
 Por otro lado también se puede realizar las instalación de las librerías por medio de Anaconda gestor de paquetes enfocado procesamiento de datos a gran escala, análisis predictivo y computación científica para Python, siendo el caso que se deseé realizar la instalación por este medio basta con instalar Anaconda ya que trae instalados los paquetes y librerías requeridos por defecto. 
-
-## Introducción:
-
-Para la realización del presente trabajo se llevo a cabo la obtención de los datos estadísticos enfocados en el tema de **Hombres y Mujeres en el Ecuador** extraídos de [Ecuador en Cifras](http://www.ecuadorencifras.gob.ec/estadisticas/) con el uso de las siguientes librerías: jupyter, pandas, bokeh.
 
 ## Metodología
 Para iniciar con el desarrollo se procedió a obtener los datos a utilizar los mismos que serian guardados en formato .csv, para ser leídos por pandas y permitiera adecuarlos para la presentación en bokeh, como bokeh no es capaz de leer una tabla completa como tal es necesario crear grupos de dichos datos para poder generar las gráficas.
